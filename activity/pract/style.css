@@ -1,0 +1,20 @@
+nav a {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid black;
+}
+
+nav a:hover {
+    color: blueviolet;
+}
+
+
+main div {
+    background-color: rgb(214, 146, 207);
+    margin-bottom: 20px;
+}
+
+#footer {
+    color: blue;
+}
