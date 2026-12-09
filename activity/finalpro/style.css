@@ -1,3 +1,9 @@
+
+/* When someone clicks Submit, the answers are sent to a free service called FormSubmit. 
+FormSubmit then emails the information to me. w3schools*/
+
+
+
 /* Remove default space around everything */
 * {
     margin: 0;
