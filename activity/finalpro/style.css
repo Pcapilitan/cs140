@@ -1,11 +1,11 @@
-/* Reset default browser styles */
+/* Remove default space around everything */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Basic page setup */
+/* Basic style for the whole page */
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
@@ -16,19 +16,19 @@ body {
     flex-direction: column;
 }
 
-/* Header - red bar at the top */
+/* Red bar at the top with the site title */
 header {
     background: #c41e3a;
     color: white;
     text-align: center;
-    padding: 1rem;
+    padding: 16px;
 }
 
 header h1 {
-    font-size: 1.8rem;
+    font-size: 29px;
 }
 
-/* Navigation bar - green bar with links */
+/* Green bar with the menu links */
 nav {
     background: #1a472a;
     display: flex;
@@ -39,49 +39,51 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    padding: 0.7rem 1rem;
+    padding: 11px 16px;
 }
 
-/* Highlight current page and hover */
+/* Make the current page and hover look red */
 nav a:hover,
 nav a.current-page {
     background: #c41e3a;
 }
 
-/* Main content area */
+/* The middle part where the page content goes */
 main {
     flex: 1;
     max-width: 900px;
     margin: 0 auto;
-    padding: 1rem;
+    padding: 16px;
 }
 
-/* Page titles */
+/* Big title on each page */
 h2 {
     color: #8b0000;
     text-align: center;
-    margin-bottom: 1rem;
+    margin-bottom: 16px;
 }
 
+/* Smaller titles */
 h3 {
-    margin: 1rem 0 0.5rem;
+    margin: 16px 0 8px;
 }
 
-/* Centered text paragraphs */
+/* Makes some text sit in the center */
 .center-text {
     text-align: center;
-    margin-bottom: 1rem;
+    margin-bottom: 16px;
 }
 
-/* Side-by-side layout for text and pictures */
+/* Puts picture and text next to each other on big screens */
 .row,
 .gift-section {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
-    margin-top: 1rem;
+    gap: 16px;
+    margin-top: 16px;
 }
 
+/* Makes the picture and text take equal space */
 .row .picture,
 .row .text,
 .gift-section .picture,
@@ -89,11 +91,12 @@ h3 {
     flex: 1 1 250px;
 }
 
-/* Picture boxes with captions */
+/* Box around pictures with a thin border */
 .photo-box {
     border: 1px solid #ccc;
 }
 
+/* Makes pictures fit the box and not stretch */
 .photo-box img,
 .picture img {
     width: 100%;
@@ -101,143 +104,155 @@ h3 {
     display: block;
 }
 
+/* Small text under the picture (the caption) */
 .photo-box figcaption {
-    padding: 0.5rem;
-    font-size: 0.85rem;
+    padding: 8px;
+    font-size: 14px;
     background: #f5f5f5;
 }
 
+/* Makes the link in the caption red */
 .photo-box figcaption a {
     color: #c41e3a;
 }
 
-/* Table styling */
+/* Style for the table on the lantern page */
 .my-table {
     width: 100%;
     border-collapse: collapse;
-    margin: 1rem 0;
+    margin: 16px 0;
 }
 
+/* Lines and space inside the table */
 .my-table th,
 .my-table td {
     border: 1px solid #ccc;
-    padding: 0.5rem;
+    padding: 8px;
     text-align: left;
 }
 
+/* Green background for the top row of the table */
 .my-table th {
     background: #1a472a;
     color: white;
 }
 
-/* Form box */
+/* Box around the form */
 .my-form {
     border: 1px solid #ccc;
-    padding: 1rem;
+    padding: 16px;
 }
 
+/* Centers the form title */
 .my-form h3 {
     text-align: center;
-    margin-bottom: 1rem;
+    margin-bottom: 16px;
 }
 
-/* Form fields */
+/* Space under each form field */
 .input-box {
-    margin-bottom: 0.8rem;
+    margin-bottom: 13px;
 }
 
+/* Makes the label sit above the box */
 .input-box label {
     display: block;
     font-weight: bold;
-    margin-bottom: 0.2rem;
+    margin-bottom: 3px;
 }
 
+/* Style for the text boxes in the form */
 .input-box input,
 .input-box textarea {
     width: 100%;
-    padding: 0.4rem;
+    padding: 6px;
     border: 1px solid #ccc;
 }
 
-/* Radio buttons for gender */
+/* Puts the Male / Female choices side by side */
 .gender-options {
     display: flex;
-    gap: 1rem;
+    gap: 16px;
 }
 
-/* Submit button */
+/* Red button to submit the form */
 .submit-btn {
     width: 100%;
-    padding: 0.6rem;
+    padding: 10px;
     background: #c41e3a;
     color: white;
     border: none;
     cursor: pointer;
 }
 
-/* Grid for the 4 lantern pictures */
+/* Makes the 4 lantern pictures sit in a grid */
 .lantern-boxes {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1rem;
-    margin-top: 1rem;
+    gap: 16px;
+    margin-top: 16px;
 }
 
+/* Box around each lantern picture */
 .lantern-boxes .box {
     border: 1px solid #ccc;
-    padding: 0.5rem;
+    padding: 8px;
     text-align: center;
 }
 
+/* Makes lantern pictures fit their box */
 .lantern-boxes .box img {
     width: 100%;
     height: auto;
 }
 
-/* Video section */
+/* Centers the video section */
 .video-area {
-    margin-top: 1.5rem;
+    margin-top: 24px;
     text-align: center;
 }
 
+/* Limits how wide the video can be */
 .video-box {
     max-width: 560px;
-    margin: 1rem auto;
+    margin: 16px auto;
 }
 
+/* Makes the YouTube video fill its box */
 .video-box iframe {
     width: 100%;
     height: 315px;
     border: none;
 }
 
-/* Footer */
+/* Green bar at the bottom */
 footer {
     background: #1a472a;
     color: white;
     text-align: center;
-    padding: 0.8rem;
+    padding: 13px;
     margin-top: auto;
 }
 
-/* Tablet size - smaller header */
+/* When the screen is tablet size (900px or smaller) */
 @media (max-width: 900px) {
     header h1 {
-        font-size: 1.5rem;
+        font-size: 24px;
     }
 }
 
-/* Mobile size - stack nav and content */
+/* When the screen is phone size (600px or smaller) */
 @media (max-width: 600px) {
     header h1 {
-        font-size: 1.3rem;
+        font-size: 21px;
     }
 
-    /* Make navigation vertical clickable boxes */
+    /* Stack the menu links on top of each other */
     nav {
         flex-direction: column;
     }
 
+    /* Make each menu link a full-width button */
     nav a {
         display: block;
         width: 100%;
@@ -245,17 +260,18 @@ footer {
         background: #2d6a4f;
     }
 
+    /* Keep the current page red */
     nav a.current-page {
         background: #c41e3a;
     }
 
-    /* Stack side-by-side sections */
+    /* Put picture and text one under the other */
     .row,
     .gift-section {
         flex-direction: column;
     }
 
-    /* Smaller video on phones */
+    /* Make the video shorter on phones */
     .video-box iframe {
         height: 200px;
     }
